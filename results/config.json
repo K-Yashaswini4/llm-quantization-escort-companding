@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "model_name": "Qwen/Qwen2.5-3B-Instruct",
+  "group_size": 128,
+  "bits_list": [
+    3,
+    4
+  ],
+  "gammas": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3333333333333333,
+    0.5,
+    0.7,
+    1.0
+  ],
+  "ppl_eval_tokens": 4096,
+  "ppl_chunk_size": 512,
+  "arc_samples": null,
+  "calib_samples_total": 4000000,
+  "n_hist_bins": 2048,
+  "eps_floor": 1e-12,
+  "lloyd_max_iters": 50,
+  "lloyd_max_samples": 200000,
+  "quant_chunk_elems": 4194304
+}

@@ -1,0 +1,24 @@
+{
+  "source_notebook": "escort_companding_simplified_final_with_results.ipynb",
+  "device": "cuda",
+  "gpu": "Tesla T4 (15.6 GB VRAM)",
+  "dtype": "torch.float16",
+  "transformers_version": "5.24.1",
+  "quantizable_linear_modules": 252,
+  "quantizable_params_billion": 2.77,
+  "total_params_billion": 3.09,
+  "quantizable_param_fraction_pct": 89.9,
+  "fp16_linear_backup_gib": 5.17,
+  "sampled_normalized_weights": 3999996,
+  "excess_kurtosis_fisher": 0.27,
+  "wikitext2_eval_tokens": 4096,
+  "arc_challenge_eval_items": 1172,
+  "synthetic_3bit_laplace_sqnr_db": {
+    "uniform": 11.17,
+    "gamma_0.1": 12.42,
+    "panter_dite_1_3": 13.33,
+    "quantile_1.0": 8.63,
+    "lloyd_max": 13.51
+  },
+  "note": "Values in summary_simple.csv reflect the exact printed precision from the executed notebook stdout table."
+}

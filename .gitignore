@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Hugging Face / PyTorch caches & large temporary checkpoints
+hf_cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.tmp
+escort_companding_weights/
+results/_bundle/
+*.zip
